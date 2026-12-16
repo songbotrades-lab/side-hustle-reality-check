@@ -2,9 +2,9 @@
 
 A simple spreadsheet that shows what a side hustle really pays per hour.
 
-Buy it for **US$5** on Gumroad: [Side Hustle Reality Check](https://songbotrade.gumroad.com/l/side-hustle-reality-check)
+Buy it for **$5**: [Side Hustle Reality Check](https://pay.songbo.trade/p/side-hustle-reality-check). You can pay by card or Solana Pay. It is also still on Gumroad at $5: [Gumroad page](https://songbotrade.gumroad.com/l/side-hustle-reality-check).
 
-This repo is only a description. The spreadsheet file is not here — you get the `.xlsx` from the shop. It opens in Excel, Google Sheets (File → Import, or upload it to Drive) and other spreadsheet apps.
+This repo is only a description. The spreadsheet file is not here. You get the `.xlsx` from the shop. It opens in Excel, Google Sheets (File → Import, or upload it to Drive) and other spreadsheet apps.
 
 Labels and instructions are bilingual: English and 中文.
 
@@ -42,9 +42,9 @@ Fill only the input cells. The result cells calculate for you. Use the same curr
 
 The verdict only compares your real hourly pay with the minimum rate you typed. It is not a promise, and it does not tell you what to do.
 
-- **Worth it / 值得做** — real hourly pay is at or above your minimum.
-- **Borderline / 两可** — real hourly pay is at least 80% of your minimum, but still below it.
-- **Not worth it / 不值得** — real hourly pay is below 80% of your minimum, or there is no monthly profit.
+- **Worth it / 值得做**: real hourly pay is at or above your minimum.
+- **Borderline / 两可**: real hourly pay is at least 80% of your minimum, but still below it.
+- **Not worth it / 不值得**: real hourly pay is below 80% of your minimum, or there is no monthly profit.
 
 A profitable month can still be "Not worth it" if the hourly pay is low. That is the point of a reality check. Compare the verdict with your life, not only the number.
 
@@ -73,12 +73,13 @@ Worked out:
 - Payback time = 250 ÷ 464 ≈ **0.54 months**
 - Verdict: **Not worth it** (11.60 is below 80% of the minimum of 20)
 
-In this example the shop makes a monthly profit, and the 250 setup cost would pay back in well under a month — but the real hourly pay is 11.60, below the 20 minimum, so the verdict is Not worth it. Profit alone can still mean low pay for your time.
+In this example the shop makes a monthly profit, and the 250 setup cost would pay back in well under a month. But the real hourly pay is 11.60, below the 20 minimum, so the verdict is Not worth it. Profit alone can still mean low pay for your time.
 
 ## Links
 
-- Buy the spreadsheet: [Gumroad product page](https://songbotrade.gumroad.com/l/side-hustle-reality-check)
-- My shop: [songbotrade.gumroad.com](https://songbotrade.gumroad.com)
+- Buy the spreadsheet: [Side Hustle Reality Check, $5](https://pay.songbo.trade/p/side-hustle-reality-check)
+- Also on Gumroad: [Gumroad product page](https://songbotrade.gumroad.com/l/side-hustle-reality-check)
+- My shop: [songbo.trade/shelf.html](https://songbo.trade/shelf.html)
 - My site: [songbo.trade](https://songbo.trade)
 - X: [@Songbotrades](https://x.com/Songbotrades)
 
